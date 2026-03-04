@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Avicenna Grammar School</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="img and site logo/Logo PNG File Final.png" alt="Avicenna Grammar School Logo">
+            </div>
+            <div class="loader-text">Avicenna Grammar School Ahmed Pur Lamma</div>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img and site logo/Logo PNG File Final.png" alt="Avicenna Grammar School Logo">
+                </a>
+                <div class="logo-text">
+                    <h1>Avicenna Grammar School</h1>
+                    <p>Empowering Minds, Shaping Futures</p>
+                </div>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>School Gallery</h1>
+            <p>Explore our school events, achievements, and memorable moments</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="exams">Exams</button>
+                <button class="filter-btn" data-filter="success">Success</button>
+                <button class="filter-btn" data-filter="activities">Activities</button>
+                <button class="filter-btn" data-filter="students">Students</button>
+                <button class="filter-btn" data-filter="classes">Classes</button>
+
+            </div>
+
+            <!-- Gallery Grid -->
+           
+            <div class="gallery-grid">
+                <!-- Events -->
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/event.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Annual Event</h3>
+                        <p>School Annual Function</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/pamflet.png" alt="School Event">
+                    <div class="gallery-overlay">
+                        <h3>School Event</h3>
+                        <p>Special Celebration</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/eventss.jpg" alt="Event">
+                    <div class="gallery-overlay">
+                        <h3>School Event</h3>
+                        <p>Annual Gathering</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/events.jpg" alt="Event">
+                    <div class="gallery-overlay">
+                        <h3>School Event</h3>
+                        <p>Annual Gathering</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/polaza.jpg" alt="Event">
+                    <div class="gallery-overlay">
+                        <h3>School Event</h3>
+                        <p>Annual Gathering</p>
+                    </div>
+                </div>
+
+                <!-- Success -->
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/kidWithFrame.jpg" alt="Success Story">
+                    <div class="gallery-overlay">
+                        <h3>Success Story</h3>
+                        <p>Student Achievement</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/kidWithFrame2.jpg" alt="Achievement">
+                    <div class="gallery-overlay">
+                        <h3>Achievement</h3>
+                        <p>Student Recognition</p>
+                    </div>
+                </div>
+
+                <!-- Activities -->
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/KidsGroup.jpg" alt="Group Activity">
+                    <div class="gallery-overlay">
+                        <h3>Group Activity</h3>
+                        <p>Students Working Together</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/kids.jpg" alt="School Activity">
+                    <div class="gallery-overlay">
+                        <h3>School Activity</h3>
+                        <p>Learning Through Play</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/kids2.jpg" alt="Activity">
+                    <div class="gallery-overlay">
+                        <h3>Activity</h3>
+                        <p>Interactive Learning</p>
+                    </div>
+                </div>
+
+                <!-- Students -->
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Our Students</h3>
+                        <p>Active Learners</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image2.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>Engaged in Learning</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image3.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>Classroom Activities</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image4.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>Learning Together</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image5.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>Active Participation</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/image6.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>School Life</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/student2.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>Group Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/students.jpg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>School Gathering</p>
+                    </div>
+                </div>
+
+                <!-- New Photos: Campus & Class Life -->
+                <!-- <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/building.jpg" alt="School Building">
+                    <div class="gallery-overlay">
+                        <h3>Our Campus</h3>
+                        <p>Front view of Avicenna Grammar School</p>
+                    </div>
+                </div> -->
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/studentsa.jpg" alt="Avicenna Campus">
+                    <div class="gallery-overlay">
+                        <h3>Students</h3>
+                        <p>School Life</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/studentsss.jpg" alt="Primary Class">
+                    <div class="gallery-overlay">
+                        <h3>Student</h3>
+                        <p>Normal Days Activities</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/kids.jpg" alt="Middle School Students">
+                    <div class="gallery-overlay">
+                        <h3>Middle School</h3>
+                        <p>Preparing students for higher education</p>
+                    </div>
+                </div>
+
+                <!-- New Photos: Events & Competitions -->
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/event.jpg" alt="School Event Day">
+                    <div class="gallery-overlay">
+                        <h3>Event Day</h3>
+                        <p>Students participating in school program</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/eventss.jpg" alt="Stage Event">
+                    <div class="gallery-overlay">
+                        <h3>Stage Performance</h3>
+                        <p>Students performing on stage</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/galery.jpg" alt="School Function">
+                    <div class="gallery-overlay">
+                        <h3>School Function</h3>
+                        <p>Parents and students at annual function</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="img and site logo/galery2.jpg" alt="Prize Distribution">
+                    <div class="gallery-overlay">
+                        <h3>Prize Distribution</h3>
+                        <p>Honouring student achievements</p>
+                    </div>
+                </div>
+
+                <!-- New Photos: Exams & Results -->
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/result.jpg" alt="Result Announcement">
+                    <div class="gallery-overlay">
+                        <h3>Result Day</h3>
+                        <p>Students receiving their results</p>
+                    </div>
+                </div>
+              
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/result12.jpg" alt="Result Announcement">
+                    <div class="gallery-overlay">
+                        <h3>Result Day</h3>
+                        <p>Students receiving their results</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/result19.jpg" alt="Result Announcement">
+                    <div class="gallery-overlay">
+                        <h3>Result Day</h3>
+                        <p>Students receiving their results</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/result22.jpg" alt="Result Announcement">
+                    <div class="gallery-overlay">
+                        <h3>Result Day</h3>
+                        <p>Students receiving their results</p>
+                    </div>
+                </div>
+                
+               
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/resultsss.jpg" alt="Board Exam Success">
+                    <div class="gallery-overlay">
+                        <h3>Board Exam Success</h3>
+                        <p>High achievement in board examinations</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/results15.jpg" alt="Board Exam Success">
+                    <div class="gallery-overlay">
+                        <h3>Board Exam Success</h3>
+                        <p>High achievement in board examinations</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/results16.jpg" alt="Board Exam Success">
+                    <div class="gallery-overlay">
+                        <h3>Board Exam Success</h3>
+                        <p>High achievement in board examinations</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exams">
+                    <img src="img and site logo/results17.jpg" alt="Board Exam Success">
+                    <div class="gallery-overlay">
+                        <h3>Board Exam Success</h3>
+                        <p>High achievement in board examinations</p>
+                    </div>
+                </div>
+
+
+
+
+                <!-- New Photos: Awards & Medals -->
+                <div class="gallery-item" data-category="success">
+                    <img src="img and site logo/awards.jpg" alt="Awards Ceremony">
+                    <div class="gallery-overlay">
+                        <h3>Awards Ceremony</h3>
+                        <p>Recognizing outstanding students</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="success">
+                    <img src="img and site logo/medals.jpg" alt="Medal Winners">
+                    <div class="gallery-overlay">
+                        <h3>Medal Winners</h3>
+                        <p>Students with medals and certificates</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="success">
+                    <img src="img and site logo/awards2.jpg" alt="Achievement Awards">
+                    <div class="gallery-overlay">
+                        <h3>Achievement Awards</h3>
+                        <p>Honouring academic and co-curricular success</p>
+                    </div>
+                </div>
+
+                <!-- New Photos: Classrooms & Facilities -->
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/classrooms.jpg" alt="Classrooms">
+                    <div class="gallery-overlay">
+                        <h3>Classrooms</h3>
+                        <p>Bright and comfortable learning spaces</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/solar.jpg" alt="Solar Panels">
+                    <div class="gallery-overlay">
+                        <h3>Solar Energy</h3>
+                        <p>Environment-friendly school infrastructure</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/polaza.jpg" alt="Play Area">
+                    <div class="gallery-overlay">
+                        <h3>Play Area</h3>
+                        <p>Safe outdoor space for students</p>
+                    </div>
+                </div>
+
+                <!-- New Photos: Students & Games -->
+                <div class="gallery-item" data-category="activities">
+                    <img src="img and site logo/IQgames.jpg" alt="IQ Games">
+                    <div class="gallery-overlay">
+                        <h3>IQ Games</h3>
+                        <p>Mind games to boost critical thinking</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/student.jpg" alt="Student Portrait">
+                    <div class="gallery-overlay">
+                        <h3>Student Portrait</h3>
+                        <p>Confident learner of Avicenna Grammar School</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="students">
+                    <img src="img and site logo/students.jpg" alt="Students Group">
+                    <div class="gallery-overlay">
+                        <h3>Students Group</h3>
+                        <p>Friends learning and growing together</p>
+                    </div>
+                </div>
+
+                <!-- classes -->
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/classrooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class2rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class3rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class4rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class5rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class6rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class7rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class8rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class9rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class10rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class18rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classes">
+                    <img src="img and site logo/class20rooms.jpg" alt="Annual Event">
+                    <div class="gallery-overlay">
+                        <h3>Class Rooms</h3>
+                        <p>Students learning in the classroom</p>
+                    </div>
+                </div>
+
+
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <a class="lightbox-prev">&#10094;</a>
+        <a class="lightbox-next">&#10095;</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Avicenna Grammar School</h3>
+                    <p>Empowering young minds through quality education with Oxford Curriculum in Ahmed Pur Lamma.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="programs.html">Early Years (Play Group - KG)</a></li>
+                        <li><a href="programs.html">Primary (1st - 5th)</a></li>
+                        <li><a href="programs.html">Middle School (6th - 8th)</a></li>
+                        <li><a href="programs.html">Extracurricular Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rao Sabir Ali Near Ayoub Colony, Ahmed Pur Lamma</p>
+                    <p><i class="fas fa-phone"></i> 0321-0456777</p>
+                    <p><i class="fas fa-envelope"></i> info@avicennagrammarschool.edu.pk</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Avicenna Grammar School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
